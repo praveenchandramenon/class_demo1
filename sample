@@ -1,0 +1,11 @@
+
+# Phishing Detection Research
+
+## Research Aim
+To evaluate machine learning models for phishing detection.
+
+## Methodology
+Use a Random Forest classifier.
+
+## Results
+Model accuracy: 85%.
