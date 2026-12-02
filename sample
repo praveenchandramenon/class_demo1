@@ -8,4 +8,4 @@ To evaluate machine learning models for phishing detection.
 Use a Random Forest classifier.
 
 ## Results
-Model accuracy: 85%.
+Model accuracy: 82%.
